@@ -1,4 +1,5 @@
-![Uploading Banner_Image.png…]()
+<img width="1983" height="793" alt="Banner_Image" src="https://github.com/user-attachments/assets/ccd9305b-f050-448a-9d09-e34579208ea5" />
+
 
 
 <h1 align="center">Hi 👋, I'm Chandramohan K</h1>
