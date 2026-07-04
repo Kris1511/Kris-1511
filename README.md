@@ -118,11 +118,11 @@
 
 <p align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kris1511&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kris1511&layout=compact&theme=tokyonight)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com?user=Kris1511&theme=tokyonight)
 
 </p>
 
@@ -132,11 +132,11 @@
 
 📧 **Email:** chandramohank231562@gmail.com
 
-💼 **LinkedIn:** https://www.linkedin.com/in/YOUR-LINKEDIN
+💼 **LinkedIn:** [https://www.linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/chandramohank15/)
 
-💻 **GitHub:** https://github.com/YOUR_GITHUB_USERNAME
+💻 **GitHub:** [https://github.com/YOUR_GITHUB_USERNAME](https://github.com/Kris1511)
 
-🧩 **LeetCode:** https://leetcode.com/YOUR_USERNAME
+🧩 **LeetCode:** [https://leetcode.com/YOUR_USERNAME](https://leetcode.com/u/chandramohan_k/)
 
 ---
 
