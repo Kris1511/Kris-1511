@@ -1,5 +1,4 @@
-<img width="1774" height="887" alt="My banner" src="https://github.com/user-attachments/assets/fcd25267-d4e1-4c2e-b287-0c0c10f4b3da" />
-
+<img width="1774" height="887" alt="My Github Banner" src="https://github.com/user-attachments/assets/60c44963-183f-486f-abe8-a7f62c8b45ff" />
 
 
 <h1 align="center">Hi 👋, I'm Chandramohan K</h1>
